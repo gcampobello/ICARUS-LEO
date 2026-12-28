@@ -41,8 +41,7 @@ ICARUS-LEO can be run through the online demo [icarusleo.eu.pythonanywhere.com](
    an interactive session viewer (`.html`).
 
 Requests are reviewed individually and accepted where the computational effort
-involved is limited. A web service that will let you run ICARUS-LEO online is
-under development; this guide will be updated when it becomes available.
+involved is limited. 
 
 ## 2. Opening the config builder
 
