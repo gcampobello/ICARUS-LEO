@@ -1,8 +1,7 @@
 # ICARUS-LEO User Guide
 
 > [!NOTE]
-> An online service that will let you run ICARUS-LEO yourself is in
-> preparation.
+> A demo web service to run ICARUS-LEO online is available at [icarusleo.eu.pythonanywhere.com](https://icarusleo.eu.pythonanywhere.com). NOTE: the demo runs one experiment at a time (parameter sweeps are not possible) and run size is limited (`n_measured × n_chunks ≤ 210,000`).
 
 This guide explains how to configure simulations with **ICARUS-LEO**, the
 simulator of Information-Centric Networking (ICN) caching over LEO satellite
