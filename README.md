@@ -43,7 +43,7 @@ produced by the simulator (a `.pkl` file and/or an interactive session viewer).
 
 ## How to cite
 
-If you use ICARUS-LEO, please cite the accompanying paper (see the reference at
+If you use ICARUS-LEO, including results obtained with the online demo, please cite the accompanying paper (see the reference at
 the top). Citation metadata is provided in [`CITATION.cff`](CITATION.cff); on
 GitHub you can use the "Cite this repository" button.
 
