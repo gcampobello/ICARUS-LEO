@@ -23,8 +23,9 @@ This repository provides documentation and examples:
   
 ## Accessing the simulator
 
-A web service that will let you run ICARUS-LEO online is under development. In the
-meantime, you can request results for your own scenarios: prepare a configuration
+A demo web service to run ICARUS-LEO online is available at [icarusleo.eu.pythonanywhere.com](https://icarusleo.eu.pythonanywhere.com).
+
+For scenarios the online demo cannot run (parameter sweeps, very large runs, or TLE/custom topologies), you can prepare a configuration
 with the config builder, as described in the user guide
 ([`docs/ICARUS-LEO-UserGuide.md`](docs/ICARUS-LEO-UserGuide.md)), and email it, as
 an attachment, to the address below.
