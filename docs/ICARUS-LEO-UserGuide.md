@@ -28,6 +28,7 @@ constellations presented in the accompanying paper. It covers three things:
 
 ## 1. How access works
 
+ICARUS-LEO can be run through the online demo (see the note above). For scenarios the demo cannot run (parameter sweeps, very large runs, TLE/custom topologies), prepare and email a configuration as follows:
 1. **Prepare** your scenario in the [config builder](https://gcampobello.github.io/ICARUS-LEO/config_builder.html), a single HTML page that
    runs in your browser.
 2. **Download** the configuration file that the builder generates: a small
